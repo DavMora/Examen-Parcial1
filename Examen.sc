@@ -8,8 +8,6 @@ def myMethod(datos: List[Double]): Double = {
   math.sqrt(sumaCuadrados / logs.length)
 }
 //Ejercicio 2
-  def ajustarPrecios(precios: List[Double], politica: Double => Double): List[Double] =
-    precios.map(politica)
   def impuesto12(precio: Double): Double =
     precio * 1.12
   def descuento10(precio: Double): Double =
